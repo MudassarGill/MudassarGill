@@ -1,72 +1,49 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:5A189A&height=200&section=header&text=Mudassar%20Gill&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20AI%20Engineer%20%7C%20Software%20Engineer&descAlignY=58&descSize=20" width="100%"/>
+<div align="center">
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=1000&color=9D4EDD&center=true&vCenter=true&width=750&lines=Full+Stack+AI+Engineer;Software+Engineer;React+%26+Next.js+Developer;Python+%26+FastAPI+Developer;Generative+AI+%26+AI+Agent+Developer;Building+Production+AI+Systems"/>
-</p>
+# Mudassar Hussain
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Full%20Stack%20AI%20Engineer-9D4EDD?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-141414?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-141414?style=for-the-badge&logo=fastapi&logoColor=009688"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-141414?style=for-the-badge&logo=postgresql&logoColor=4169E1"/>
-  <img src="https://img.shields.io/badge/MongoDB-141414?style=for-the-badge&logo=mongodb&logoColor=00ED64"/>
-</p>
+**AI Engineer & Full-Stack Developer**
 
----
+[![Hire me on Upwork](https://img.shields.io/badge/Hire_me_on_Upwork-126B38?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~017634240740cb64f7)
+[![Portfolio](https://img.shields.io/badge/Portfolio-182C46?style=for-the-badge)](https://mudassar-hussain-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mudassar-hussain-ai/)
 
-## 👋 About Me
+</div>
 
-I'm a **Full Stack AI Engineer and Software Engineer** who loves building complete products end to end — from **responsive React and Next.js frontends to scalable Python/FastAPI backends and AI-powered features**.
+I build AI agents, document assistants, and full-stack web applications with Python, FastAPI, and React. I also automate business workflows with n8n and publish Python tools for developers working with text and machine learning datasets.
 
-My focus is on creating **clean, efficient, production-ready applications** that put modern AI to real use.
+## Selected work
 
-- 🌐 Building modern web apps with **React, Next.js & Tailwind CSS**
-- ⚙️ Developing fast, scalable **REST APIs with Python & FastAPI**
-- 🗄️ Designing databases with **PostgreSQL, SQL & MongoDB**
-- 🤖 Integrating **LLMs, AI agents & RAG pipelines** into real products
-- 📦 Shipping with **Docker & CI/CD**
+### [Personalized E-Learning Assistant](https://github.com/MudassarGill/End-to-End-Personalized-E-Learning-Assistant)
 
----
+Students upload notes or PDFs and get summaries, keywords, and practice quizzes in English or Urdu. A React interface connects to a FastAPI backend that uses BART for summarization and TF-IDF for keyword extraction.
 
-## 🛠️ Tech Stack
+### [Product Review Intelligence](https://github.com/MudassarGill/Product-review-intelligence-system)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,js,tailwind,html,css,python,fastapi,postgres,mysql,mongodb,tensorflow,pytorch,sklearn,opencv,pandas,numpy,cpp,docker,kubernetes,aws,gcp,githubactions,jenkins,vercel,git,github,vscode,postman,linux&perline=10" />
-</p>
+I built a sentiment classifier for customer reviews using logistic regression and word counts. The repository shows how I organize the machine learning workflow from data ingestion through model deployment.
 
-<p align="center">
-  <sub><b>Also:</b> REST APIs • SQL • Keras • Hugging Face Transformers • LLMs & Fine-tuning • RAG Pipelines • AI Agents • Prompt Engineering • NLP (NLTK, SpaCy) • MLflow • Render • Railway</sub>
-</p>
+### NextHire AI
 
----
+I built a voice-based mock interview app that evaluates answers and gives candidates feedback. The FastAPI backend uses Llama 3.3 through Groq to score responses.
 
-## 🔥 GitHub Streak
+## Python packages on PyPI
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MudassarGill&theme=radical&hide_border=true&background=0d1117" />
-</p>
+**[PreMLCheck](https://pypi.org/project/premlcheck/)** checks a dataset before model training. It flags missing values, class imbalance, and potential overfitting risks.
 
----
+**[AutoPX](https://pypi.org/project/AutoPX/)** prepares raw text for NLP models and generates a report explaining which preprocessing steps it chose and why. [Explore the source code](https://github.com/MudassarGill/AutoPX).
 
-## 🌱 Current Goals
+## Client work
 
-- 🚀 Build and ship more **full stack, AI-powered products**
-- 🧠 Deepen expertise in **LLM applications, AI agents & RAG systems**
-- ☁️ Strengthen **scalable backend architecture & cloud deployment**
-- 🤝 Contribute to **open-source projects**
+- **Website chatbot** — Delivered a custom chatbot ahead of a 24-hour deadline and received a five-star review on Upwork.
+- **Install Energy** — Built a responsive WordPress website for a UK home battery storage business. Visitors can compare packages and request a home assessment.
 
----
+## Tools I use
 
-## 📫 Let's Connect
+- **AI and automation** — Retrieval-augmented generation (RAG), LangChain, OpenAI API, n8n, webhooks
+- **Machine learning** — TensorFlow, Keras, scikit-learn, pandas, Hugging Face Transformers
+- **Web development** — Python, FastAPI, React, Next.js, Tailwind CSS, PostgreSQL, MongoDB
+- **Deployment and MLOps** — Docker, AWS, GitHub Actions, MLflow, DVC
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mudassar-hussain-6533"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:mudassarhussain6533@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://mudassar-hussain-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-9D4EDD?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
-</p>
+## Work with me
 
-<p align="center">
-  <i>I enjoy exploring new technologies and turning AI ideas into working products. Thanks for visiting! 🙌</i>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5A189A,100:9D4EDD&height=120&section=footer" width="100%"/>
+Have a document collection you want to search, a workflow to automate, or an AI feature to add to your app? [Send me a project brief on Upwork](https://www.upwork.com/freelancers/~017634240740cb64f7) with an example of the input and the result you want.
